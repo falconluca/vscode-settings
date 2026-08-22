@@ -14,72 +14,72 @@
   // 左侧栏开关
   {
     "key": "cmd+1",
-    "command": "workbench.action.toggleSidebarVisibility"
+    "command": "workbench.action.toggleSidebarVisibility",
   },
   // 禁用 cmd+b 默认的切换侧栏（cmd+b 改用于「定位文件」，见第 3 组）
   {
     "key": "cmd+b",
-    "command": "-workbench.action.toggleSidebarVisibility"
+    "command": "-workbench.action.toggleSidebarVisibility",
   },
   // 打开源代码管理（SCM）视图：SCM 已激活时
   {
     "key": "shift+cmd+g",
     "command": "workbench.view.scm",
-    "when": "workbench.scm.active"
+    "when": "workbench.scm.active",
   },
   // 打开 SCM 视图：SCM 未激活时
   {
     "key": "shift+ctrl+g",
     "command": "workbench.view.scm",
-    "when": "-workbench.scm.active"
+    "when": "-workbench.scm.active",
   },
   // 底部面板开关
   {
     "key": "cmd+2",
-    "command": "workbench.action.togglePanel"
+    "command": "workbench.action.togglePanel",
   },
   // 禁用 cmd+j 默认的切换面板（改用 cmd+2）
   {
     "key": "cmd+j",
-    "command": "-workbench.action.togglePanel"
+    "command": "-workbench.action.togglePanel",
   },
   // 切换 GitLens 提交图（Commit Graph）
   {
     "key": "shift+cmd+c",
     "command": "-workbench.action.terminal.openNativeConsole",
-    "when": "!terminalFocus"
+    "when": "!terminalFocus",
   },
   // 终端开关
   {
     "key": "shift+cmd+t",
     "command": "workbench.action.terminal.toggleTerminal",
-    "when": "terminal.active"
+    "when": "terminal.active",
   },
   // 禁用 ctrl+` 默认的切换终端（改用 shift+cmd+t）
   {
     "key": "ctrl+`",
     "command": "-workbench.action.terminal.toggleTerminal",
-    "when": "terminal.active"
+    "when": "terminal.active",
   },
   // 禁用 shift+cmd+t 默认的「重新打开已关闭编辑器」
   {
     "key": "shift+cmd+t",
-    "command": "-workbench.action.reopenClosedEditor"
+    "command": "-workbench.action.reopenClosedEditor",
   },
   // 右侧栏开关（AI Chat 面板）
   {
     "key": "cmd+3",
-    "command": "workbench.action.toggleAuxiliaryBar"
+    "command": "workbench.action.toggleAuxiliaryBar",
   },
   // 禁用 alt+cmd+b 默认的切换右侧栏（alt+cmd+b 改用于「折叠目录」，见第 3 组）
   {
     "key": "alt+cmd+b",
-    "command": "-workbench.action.toggleAuxiliaryBar"
+    "command": "-workbench.action.toggleAuxiliaryBar",
   },
   // 创建终端编辑器（延续 cmd+数字键体系）
   {
     "key": "cmd+4",
-    "command": "workbench.action.createTerminalEditor"
+    "command": "workbench.action.createTerminalEditor",
   },
 
   /* ============================================================
@@ -89,32 +89,32 @@
   // 向右分屏
   {
     "key": "ctrl+s ctrl+v",
-    "command": "workbench.action.splitEditorRight"
+    "command": "workbench.action.splitEditorRight",
   },
   // 禁用默认的 cmd+k cmd+\ 向右分屏
   {
     "key": "cmd+k cmd+\\",
-    "command": "-workbench.action.splitEditorRight"
+    "command": "-workbench.action.splitEditorRight",
   },
   // 向下分屏
   {
     "key": "ctrl+s ctrl+h",
-    "command": "workbench.action.splitEditorDown"
+    "command": "workbench.action.splitEditorDown",
   },
   // 禁用默认的 cmd+k cmd+\ 向下分屏
   {
     "key": "cmd+k cmd+\\",
-    "command": "-workbench.action.splitEditorDown"
+    "command": "-workbench.action.splitEditorDown",
   },
   // 关闭其他编辑器（只保留当前）
   {
     "key": "ctrl+s ctrl+o",
-    "command": "workbench.action.closeOtherEditors"
+    "command": "workbench.action.closeOtherEditors",
   },
   // 禁用默认的 alt+cmd+t 关闭其他编辑器
   {
     "key": "alt+cmd+t",
-    "command": "-workbench.action.closeOtherEditors"
+    "command": "-workbench.action.closeOtherEditors",
   },
 
   /* ============================================================
@@ -123,32 +123,32 @@
   // 在文件树中定位 / 高亮当前文件（cmd+b 已从侧栏开关改为此功能）
   {
     "key": "cmd+b",
-    "command": "workbench.files.action.showActiveFileInExplorer"
+    "command": "workbench.files.action.showActiveFileInExplorer",
   },
   // 折叠文件树所有目录（alt+cmd+b 已从右侧栏开关改为此功能）
   {
     "key": "alt+cmd+b",
-    "command": "workbench.files.action.collapseExplorerFolders"
+    "command": "workbench.files.action.collapseExplorerFolders",
   },
   // 新建文件
   {
     "key": "cmd+n",
-    "command": "explorer.newFile"
+    "command": "explorer.newFile",
   },
   // 禁用 cmd+n 默认的「新建无标题文件」（改用资源管理器新建文件）
   {
     "key": "cmd+n",
-    "command": "-workbench.action.files.newUntitledFile"
+    "command": "-workbench.action.files.newUntitledFile",
   },
   // 新建文件夹
   {
     "key": "shift+cmd+n",
-    "command": "explorer.newFolder"
+    "command": "explorer.newFolder",
   },
   // 禁用 shift+cmd+n 默认的「新建窗口」（改用新建文件夹）
   {
     "key": "shift+cmd+n",
-    "command": "-workbench.action.newWindow"
+    "command": "-workbench.action.newWindow",
   },
 
   /* ============================================================
@@ -157,49 +157,49 @@
   // Emmet 向外扩选（HTML 标签平衡选择）
   {
     "key": "alt+cmd+a",
-    "command": "editor.emmet.action.balanceOut"
+    "command": "editor.emmet.action.balanceOut",
   },
   // 向下复制当前行（借鉴 JetBrains）
   {
     "key": "cmd+d",
     "command": "editor.action.copyLinesDownAction",
-    "when": "editorTextFocus && !editorReadonly"
+    "when": "editorTextFocus && !editorReadonly",
   },
   // 禁用 cmd+d 在 Notebook 中的「添加查找匹配到选区」
   {
     "key": "cmd+d",
     "command": "-notebook.addFindMatchToSelection",
-    "when": "config.notebook.multiCursor.enabled && notebookCellEditorFocused && activeEditor == 'workbench.editor.notebook'"
+    "when": "config.notebook.multiCursor.enabled && notebookCellEditorFocused && activeEditor == 'workbench.editor.notebook'",
   },
   // 禁用 cmd+d 默认的「添加下一个匹配到选区」（让位给复制行）
   {
     "key": "cmd+d",
     "command": "-editor.action.addSelectionToNextFindMatch",
-    "when": "editorFocus"
+    "when": "editorFocus",
   },
   // 禁用默认的 shift+alt+down 复制行（已改用 cmd+d）
   {
     "key": "shift+alt+down",
     "command": "-editor.action.copyLinesDownAction",
-    "when": "editorTextFocus && !editorReadonly"
+    "when": "editorTextFocus && !editorReadonly",
   },
   // 虚拟行选择（整行选中）
   {
     "key": "ctrl+l",
     "command": "expandLineSelection",
-    "when": "textInputFocus"
+    "when": "textInputFocus",
   },
   // 禁用 ctrl+l 默认的「新建聊天」
   {
     "key": "ctrl+l",
     "command": "-workbench.action.chat.newChat",
-    "when": "chatIsEnabled && inChat && chatLocation != 'editing-session'"
+    "when": "chatIsEnabled && inChat && chatLocation != 'editing-session'",
   },
   // 禁用 ctrl+l 默认的「Notebook 居中当前单元格」
   {
     "key": "ctrl+l",
     "command": "-notebook.centerActiveCell",
-    "when": "notebookEditorFocused"
+    "when": "notebookEditorFocused",
   },
 
   /* ============================================================
@@ -208,74 +208,74 @@
   // 跳转到指定行
   {
     "key": "cmd+g",
-    "command": "workbench.action.gotoLine"
+    "command": "workbench.action.gotoLine",
   },
   // 禁用 cmd+l 默认的整行选择（整行选择改用 ctrl+l）
   {
     "key": "cmd+l",
     "command": "-expandLineSelection",
-    "when": "textInputFocus"
+    "when": "textInputFocus",
   },
   // 禁用 cmd+l 组合键的 Live Server 上线（避免冲突）
   {
     "key": "cmd+l cmd+o",
     "command": "-extension.liveServer.goOnline",
-    "when": "editorTextFocus"
+    "when": "editorTextFocus",
   },
   // 禁用 cmd+l 组合键的 Live Server 下线（避免冲突）
   {
     "key": "cmd+l cmd+c",
     "command": "-extension.liveServer.goOffline",
-    "when": "editorTextFocus"
+    "when": "editorTextFocus",
   },
   // 后退（光标跳转历史回退）
   {
     "key": "alt+cmd+left",
     "command": "workbench.action.navigateBack",
-    "when": "canNavigateBack"
+    "when": "canNavigateBack",
   },
   // 禁用默认的 ctrl+- 后退
   {
     "key": "ctrl+-",
     "command": "-workbench.action.navigateBack",
-    "when": "canNavigateBack"
+    "when": "canNavigateBack",
   },
   // 前进（光标跳转历史前进）
   {
     "key": "alt+cmd+right",
     "command": "workbench.action.navigateForward",
-    "when": "canNavigateForward"
+    "when": "canNavigateForward",
   },
   // 禁用默认的 ctrl+shift+- 前进
   {
     "key": "ctrl+shift+-",
     "command": "-workbench.action.navigateForward",
-    "when": "canNavigateForward"
+    "when": "canNavigateForward",
   },
   // alt+cmd+right 同时禁用以下默认绑定（切换编辑器标签 / 快速输入 / 终端窗格），让位给「前进」
   {
     "key": "alt+cmd+right",
-    "command": "-workbench.action.nextEditor"
+    "command": "-workbench.action.nextEditor",
   },
   {
     "key": "alt+cmd+right",
     "command": "-quickInput.acceptInBackground",
-    "when": "cursorAtEndOfQuickInputBox && inQuickInput && quickInputType == 'quickPick' || inQuickInput && !inputFocus && quickInputType == 'quickPick'"
+    "when": "cursorAtEndOfQuickInputBox && inQuickInput && quickInputType == 'quickPick' || inQuickInput && !inputFocus && quickInputType == 'quickPick'",
   },
   {
     "key": "alt+cmd+right",
     "command": "-workbench.action.terminal.focusNextPane",
-    "when": "terminalFocus && terminalHasBeenCreated || terminalFocus && terminalProcessSupported"
+    "when": "terminalFocus && terminalHasBeenCreated || terminalFocus && terminalProcessSupported",
   },
   // alt+cmd+left 同时禁用以下默认绑定（切换编辑器标签 / 终端窗格），让位给「后退」
   {
     "key": "alt+cmd+left",
-    "command": "-workbench.action.previousEditor"
+    "command": "-workbench.action.previousEditor",
   },
   {
     "key": "alt+cmd+left",
     "command": "-workbench.action.terminal.focusPreviousPane",
-    "when": "terminalFocus && terminalHasBeenCreated || terminalFocus && terminalProcessSupported"
+    "when": "terminalFocus && terminalHasBeenCreated || terminalFocus && terminalProcessSupported",
   },
 
   /* ============================================================
@@ -285,60 +285,60 @@
   // leader 键 ctrl+g：禁用其默认的「跳转到行」（跳行改用 cmd+l）
   {
     "key": "ctrl+g",
-    "command": "-workbench.action.gotoLine"
+    "command": "-workbench.action.gotoLine",
   },
   // 跳转到定义（Definition）
   {
     "key": "ctrl+g ctrl+d",
     "command": "editor.action.revealDefinition",
-    "when": "editorHasDefinitionProvider && editorTextFocus"
+    "when": "editorHasDefinitionProvider && editorTextFocus",
   },
   // 禁用默认的 F12 跳转定义
   {
     "key": "f12",
     "command": "-editor.action.revealDefinition",
-    "when": "editorHasDefinitionProvider && editorTextFocus"
+    "when": "editorHasDefinitionProvider && editorTextFocus",
   },
   // 跳转到类型定义（Type Definition）
   {
     "key": "ctrl+g ctrl+y",
-    "command": "editor.action.goToTypeDefinition"
+    "command": "editor.action.goToTypeDefinition",
   },
   // 跳转到实现（Implementation）
   {
     "key": "ctrl+g ctrl+i",
     "command": "editor.action.goToImplementation",
-    "when": "editorHasImplementationProvider && editorTextFocus"
+    "when": "editorHasImplementationProvider && editorTextFocus",
   },
   // 禁用默认的 cmd+f12 跳转实现
   {
     "key": "cmd+f12",
     "command": "-editor.action.goToImplementation",
-    "when": "editorHasImplementationProvider && editorTextFocus"
+    "when": "editorHasImplementationProvider && editorTextFocus",
   },
   // 查找所有引用（References）
   {
     "key": "ctrl+g ctrl+r",
     "command": "editor.action.goToReferences",
-    "when": "editorHasReferenceProvider && editorTextFocus && !inReferenceSearchEditor && !isInEmbeddedEditor"
+    "when": "editorHasReferenceProvider && editorTextFocus && !inReferenceSearchEditor && !isInEmbeddedEditor",
   },
   // 禁用默认的 shift+f12 查找引用
   {
     "key": "shift+f12",
     "command": "-editor.action.goToReferences",
-    "when": "editorHasReferenceProvider && editorTextFocus && !inReferenceSearchEditor && !isInEmbeddedEditor"
+    "when": "editorHasReferenceProvider && editorTextFocus && !inReferenceSearchEditor && !isInEmbeddedEditor",
   },
   // 显示悬停信息（Hover）
   {
     "key": "ctrl+g ctrl+k",
     "command": "editor.action.showHover",
-    "when": "editorTextFocus"
+    "when": "editorTextFocus",
   },
   // 禁用默认的 cmd+k cmd+i 显示悬停
   {
     "key": "cmd+k cmd+i",
     "command": "-editor.action.showHover",
-    "when": "editorTextFocus"
+    "when": "editorTextFocus",
   },
 
   /* ============================================================
@@ -348,19 +348,19 @@
   {
     "key": "alt+cmd+v",
     "command": "-workbench.action.editorDictation.start",
-    "when": "hasSpeechProvider && !editorReadonly && !speechToTextInProgress"
+    "when": "hasSpeechProvider && !editorReadonly && !speechToTextInProgress",
   },
   // 触发代码建议（自动补全）
   {
     "key": "alt+cmd+v",
     "command": "editor.action.triggerSuggest",
-    "when": "editorHasCompletionItemProvider && textInputFocus && !editorReadonly && !suggestWidgetVisible"
+    "when": "editorHasCompletionItemProvider && textInputFocus && !editorReadonly && !suggestWidgetVisible",
   },
   // 禁用默认的 alt+escape 触发建议
   {
     "key": "alt+escape",
     "command": "-editor.action.triggerSuggest",
-    "when": "editorHasCompletionItemProvider && textInputFocus && !editorReadonly && !suggestWidgetVisible"
+    "when": "editorHasCompletionItemProvider && textInputFocus && !editorReadonly && !suggestWidgetVisible",
   },
 
   /* ============================================================
@@ -369,7 +369,7 @@
   // 全局代码搜索
   {
     "key": "ctrl+f",
-    "command": "periscope.search"
+    "command": "periscope.search",
   },
 
   /* ============================================================
@@ -378,213 +378,190 @@
   // 回滚所有改动（git clean -fd）
   {
     "key": "ctrl+x",
-    "command": "git.cleanAll"
+    "command": "git.cleanAll",
   },
   // 回滚当前文件改动（git clean）
   {
     "key": "ctrl+z",
-    "command": "git.clean"
+    "command": "git.clean",
   },
   // 打开 git diff / 源文件
   {
     "key": "ctrl+1",
-    "command": "git.openFile"
+    "command": "git.openFile",
   },
   // 在 diff 右侧编辑器打开工作区文件
   {
     "key": "ctrl+1",
     "command": "gitlens.openWorkingFileInDiffRight",
-    "when": "gitlens:enabled && isInDiffRightEditor && resourceScheme =~ /^(gitlens|pr)$/"
+    "when": "gitlens:enabled && isInDiffRightEditor && resourceScheme =~ /^(gitlens|pr)$/",
   },
   // 在 git-graph diff 中打开文件
   {
     "key": "ctrl+1",
     "command": "git-graph.openFile",
-    "when": "git-graph:codiconsSupported && isInDiffEditor && resourceScheme == 'git-graph'"
+    "when": "git-graph:codiconsSupported && isInDiffEditor && resourceScheme == 'git-graph'",
   },
   // 禁用 ctrl+1 默认的「打开第 1 个编辑器」
   {
     "key": "ctrl+1",
-    "command": "-workbench.action.openEditorAtIndex1"
+    "command": "-workbench.action.openEditorAtIndex1",
   },
   // 打开 git-graph 视图
   {
     "key": "ctrl+2",
-    "command": "git-graph.view"
+    "command": "git-graph.view",
   },
   // 禁用 ctrl+2 默认的「打开第 2 个编辑器」
   {
     "key": "ctrl+2",
-    "command": "-workbench.action.openEditorAtIndex2"
+    "command": "-workbench.action.openEditorAtIndex2",
   },
   // 切换当前文件 GitLens blame（alternate 键映射模式）
   {
     "key": "ctrl+3",
     "command": "gitlens.toggleFileBlame",
-    "when": "editorTextFocus && config.gitlens.keymap == 'alternate' && gitlens:activeFileStatus =~ /blameable/"
+    "when": "editorTextFocus && config.gitlens.keymap == 'alternate' && gitlens:activeFileStatus =~ /blameable/",
   },
   // 切换当前文件 GitLens blame（chorded 键映射模式）
   {
     "key": "ctrl+3",
     "command": "gitlens.toggleFileBlame",
-    "when": "editorTextFocus && config.gitlens.keymap == 'chorded' && gitlens:activeFileStatus =~ /blameable/"
+    "when": "editorTextFocus && config.gitlens.keymap == 'chorded' && gitlens:activeFileStatus =~ /blameable/",
   },
   // 禁用默认的 alt+b 切换 blame（alternate 模式）
   {
     "key": "alt+b",
     "command": "-gitlens.toggleFileBlame",
-    "when": "editorTextFocus && config.gitlens.keymap == 'alternate' && gitlens:activeFileStatus =~ /blameable/"
+    "when": "editorTextFocus && config.gitlens.keymap == 'alternate' && gitlens:activeFileStatus =~ /blameable/",
   },
   // 禁用默认的 alt+cmd+g b 切换 blame（chorded 模式）
   {
     "key": "alt+cmd+g b",
     "command": "-gitlens.toggleFileBlame",
-    "when": "editorTextFocus && config.gitlens.keymap == 'chorded' && gitlens:activeFileStatus =~ /blameable/"
+    "when": "editorTextFocus && config.gitlens.keymap == 'chorded' && gitlens:activeFileStatus =~ /blameable/",
   },
   // 禁用 ctrl+3 默认的「打开第 3 个编辑器」
   {
     "key": "ctrl+3",
-    "command": "-workbench.action.openEditorAtIndex3"
+    "command": "-workbench.action.openEditorAtIndex3",
   },
   // Git pull（借鉴 JetBrains）
   {
     "key": "cmd+t",
-    "command": "git.pullFrom"
+    "command": "git.pullFrom",
   },
   // 禁用 cmd+t 默认的「跳转到符号」
   {
     "key": "cmd+t",
-    "command": "-workbench.action.showAllSymbols"
+    "command": "-workbench.action.showAllSymbols",
   },
   // Git push（借鉴 JetBrains）
   {
     "key": "shift+cmd+k",
-    "command": "git.pushTo"
+    "command": "git.pushTo",
   },
   // 禁用 shift+cmd+k 默认的「删除当前行」
   {
     "key": "shift+cmd+k",
     "command": "-editor.action.deleteLines",
-    "when": "textInputFocus && !editorReadonly"
+    "when": "textInputFocus && !editorReadonly",
   },
   // 禁用 cmd+g 默认的「查找下一个匹配」
   {
     "key": "cmd+g",
     "command": "-editor.action.nextMatchFindAction",
-    "when": "editorFocus"
+    "when": "editorFocus",
   },
-  // 切换/检出分支（git checkout）
+  // 切换 git-log--graph（提交图搜索）
   {
     "key": "ctrl+c",
-    "command": "git.checkout"
+    "command": "git.checkout",
   },
-  // 禁用 cmd+g 在 Notebook 查找窗口的「查找下一个」（cmd+g 已改用于「跳转到行」）
   {
     "key": "cmd+g",
     "command": "-notebook.findNext.fromWidget",
-    "when": "findWidgetVisible && notebookEditorFocused"
+    "when": "findWidgetVisible && notebookEditorFocused",
   },
-  // 禁用 cmd+g 在终端的「转到最近目录」
   {
     "key": "cmd+g",
     "command": "-workbench.action.terminal.goToRecentDirectory",
-    "when": "terminalFocus && terminalHasBeenCreated || terminalFocus && terminalProcessSupported"
+    "when": "terminalFocus && terminalHasBeenCreated || terminalFocus && terminalProcessSupported",
   },
-  // 禁用 cmd+g 在终端的「查找下一个」
   {
     "key": "cmd+g",
     "command": "-workbench.action.terminal.findNext",
-    "when": "terminalFindFocused && terminalHasBeenCreated || terminalFindFocused && terminalProcessSupported || terminalFocusInAny && terminalHasBeenCreated || terminalFocusInAny && terminalProcessSupported"
+    "when": "terminalFindFocused && terminalHasBeenCreated || terminalFindFocused && terminalProcessSupported || terminalFocusInAny && terminalHasBeenCreated || terminalFocusInAny && terminalProcessSupported",
   },
-  // 禁用 cmd+g 在浏览器预览的「查找下一个」
   {
     "key": "cmd+g",
     "command": "-workbench.action.browser.findNext",
-    "when": "browserFindWidgetVisible && activeEditor == 'workbench.editor.browser'"
+    "when": "browserFindWidgetVisible && activeEditor == 'workbench.editor.browser'",
   },
-  // 禁用 shift+cmd+c 在浏览器预览的「添加元素到聊天」（shift+cmd+c 已改用于「复制相对路径」）
   {
     "key": "shift+cmd+c",
     "command": "-workbench.action.browser.addElementToChat",
-    "when": "browserHasUrl && chatIsEnabled && !browserHasError && activeEditor == 'workbench.editor.browser'"
+    "when": "browserHasUrl && chatIsEnabled && !browserHasError && activeEditor == 'workbench.editor.browser'",
   },
-  /* ============================================================
-   * 10. 复制路径（Copy Path）
-   *     shift+cmd+c → 复制相对路径 / ctrl+shift+cmd+c → 复制绝对路径
-   *     其余为禁用对应的默认绑定，避免冲突
-   * ============================================================ */
-  // 禁用编辑器内「复制相对路径」默认键（cmd+k shift+alt+cmd+c）
   {
     "key": "cmd+k shift+alt+cmd+c",
     "command": "-copyRelativeFilePath",
-    "when": "editorFocus"
+    "when": "editorFocus",
   },
-  // 禁用编辑器外「复制相对路径」默认键（shift+alt+cmd+c）
   {
     "key": "shift+alt+cmd+c",
     "command": "-copyRelativeFilePath",
-    "when": "!editorFocus"
+    "when": "!editorFocus",
   },
-  // 复制当前文件的相对路径
   {
     "key": "shift+cmd+c",
-    "command": "copyRelativeFilePath"
+    "command": "copyRelativeFilePath",
   },
-  // 禁用搜索结果「复制路径」默认键（alt+cmd+c）
   {
     "key": "alt+cmd+c",
     "command": "-search.action.copyPath",
-    "when": "fileMatchOrFolderMatchWithResourceFocus"
+    "when": "fileMatchOrFolderMatchWithResourceFocus",
   },
-  // 禁用编辑器外「复制绝对路径」默认键（alt+cmd+c）
   {
     "key": "alt+cmd+c",
     "command": "-copyFilePath",
-    "when": "!editorFocus"
+    "when": "!editorFocus",
   },
-  // 禁用编辑器内「复制绝对路径」默认键（cmd+k alt+cmd+c）
   {
     "key": "cmd+k alt+cmd+c",
     "command": "-copyFilePath",
-    "when": "editorFocus"
+    "when": "editorFocus",
   },
-  // 复制当前文件的绝对路径
   {
     "key": "ctrl+shift+cmd+c",
-    "command": "copyFilePath"
+    "command": "copyFilePath",
   },
-  // 以预览方式重新打开 Markdown（shift+cmd+m）
   {
     "key": "shift+cmd+m",
-    "command": "markdown.reopenAsPreview"
+    "command": "markdown.reopenAsPreview",
   },
-  // 以源码方式重新打开 Markdown（ctrl+shift+cmd+m）
   {
     "key": "ctrl+shift+cmd+m",
-    "command": "markdown.reopenAsSource"
+    "command": "markdown.reopenAsSource",
   },
-  // 禁用 cmd+o 默认的「打开文件」（占位禁用，when: false 永不触发）
   {
     "key": "cmd+o",
     "command": "-workbench.action.files.openFile",
-    "when": "false"
+    "when": "false",
   },
-  // 禁用 cmd+o 在工作区场景的「打开文件夹」
   {
     "key": "cmd+o",
     "command": "-workbench.action.files.openFolderViaWorkspace",
-    "when": "!openFolderWorkspaceSupport && workbenchState == 'workspace'"
+    "when": "!openFolderWorkspaceSupport && workbenchState == 'workspace'",
   },
-  // 禁用 cmd+o 的「打开文件/文件夹」对话框
   {
     "key": "cmd+o",
     "command": "-workbench.action.files.openFileFolder",
-    "when": "isMacNative && openFolderWorkspaceSupport"
+    "when": "isMacNative && openFolderWorkspaceSupport",
   },
-  // 禁用 cmd+o 在远程场景的「打开本地文件/文件夹」
   {
     "key": "cmd+o",
     "command": "-workbench.action.files.openLocalFileFolder",
-    "when": "remoteFileDialogVisible"
-  }
+    "when": "remoteFileDialogVisible",
+  },
 ]
