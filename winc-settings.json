@@ -1,0 +1,156 @@
+{
+  "editor": {
+    "size": 17,
+    "lineHeight": 1.8,
+    "diffInline": false,
+    "statusBar": false
+  },
+  "ui": {
+    "animations": true,
+    "size": 16
+  },
+  "markdown": {
+    "size": 18
+  },
+  "terminal": {
+    "enabled": true,
+    "position": "bottom"
+  },
+  "git": {
+    "enabled": true,
+    "commitTree": true
+  },
+  "remote": {
+    "enabled": true
+  },
+  "keyboard": {
+    "keymap": "vscode",
+    "shortcuts": {
+      "addNextOccurrence": [],
+      "closeOtherTabs": [
+        "ctrl+s ctrl+o"
+      ],
+      "copyLinesDown": [
+        "cmd+d"
+      ],
+      "copyPath": [
+        "ctrl+shift+cmd+c"
+      ],
+      "copyRelativePath": [
+        "shift+cmd+c"
+      ],
+      "deleteLine": [],
+      "diffOpenSource": [
+        "ctrl+1"
+      ],
+      "findNext": [
+        "f3"
+      ],
+      "findReferences": [
+        "ctrl+g ctrl+r"
+      ],
+      "focusTab1": [],
+      "focusTab2": [],
+      "focusTab3": [],
+      "gitPullFrom": [
+        "cmd+t"
+      ],
+      "gitPushTo": [
+        "shift+cmd+k"
+      ],
+      "gitSwitchBranch": [
+        "ctrl+c"
+      ],
+      "goBack": [
+        "mouse_back",
+        "alt+cmd+left"
+      ],
+      "goForward": [
+        "mouse_forward",
+        "alt+cmd+right"
+      ],
+      "goToDefinition": [
+        "ctrl+g ctrl+d"
+      ],
+      "goToImplementation": [
+        "ctrl+g ctrl+i"
+      ],
+      "goToLine": [
+        "cmd+g"
+      ],
+      "goToTypeDefinition": [
+        "ctrl+g ctrl+y"
+      ],
+      "lspComplete": [
+        "ctrl+space",
+        "cmd+i",
+        "alt+cmd+v"
+      ],
+      "lspHover": [
+        "ctrl+g ctrl+k"
+      ],
+      "newEditorTerminal": [
+        "cmd+4"
+      ],
+      "newFile": [],
+      "newWindow": [],
+      "nextTab": [
+        "shift+cmd+]"
+      ],
+      "nextTerminalPane": [],
+      "openFile": [],
+      "openInTerminal": [],
+      "previousTab": [
+        "shift+cmd+["
+      ],
+      "previousTerminalPane": [],
+      "reopenClosed": [],
+      "revealActiveInTree": [
+        "cmd+b"
+      ],
+      "selectLine": [
+        "ctrl+l"
+      ],
+      "showCommit": [
+        "ctrl+shift+g",
+        "shift+cmd+g"
+      ],
+      "showDebugPanel": [
+        "shift+cmd+d"
+      ],
+      "splitDown": [
+        "ctrl+s ctrl+h"
+      ],
+      "splitRight": [
+        "cmd+\\",
+        "ctrl+s ctrl+v"
+      ],
+      "toggleOtherTerminalPanel": [
+        "cmd+3"
+      ],
+      "toggleSidebar": [
+        "cmd+1"
+      ],
+      "toggleTerminal": [
+        "shift+cmd+t"
+      ],
+      "toggleTerminalPanel": [
+        "cmd+2"
+      ]
+    }
+  },
+  "lsp": {
+    "enabled": false
+  },
+  "debug": {
+    "enabled": true
+  },
+  "plugins": {
+    "enabled": false
+  },
+  "theme": "dark",
+  "appIcon": "graphite-orange",
+  "lightTheme": "mist",
+  "darkTheme": "winc-slate",
+  "language": "en-US"
+}

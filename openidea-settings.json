@@ -1,0 +1,9 @@
+{
+  "format": "openidea-settings",
+  "version": 1,
+  "settings": "keymapOverrides = { \"toolwindow.bookmarks\" = [], \"toolwindow.find\" = [], \"toolwindow.git\" = [\"Meta+2\"], \"toolwindow.problems\" = [], \"toolwindow.run\" = [\"Meta+6\"], \"toolwindow.terminal\" = [\"Meta+4\"], \"toolwindow.toggleRight\" = [\"Meta+3\"], \"vcs.annotate\" = [\"Alt+Meta+3\"] }\n[appearance]\nlocale = \"en\"\ntheme = \"dark\"\naccent = \"#e038cc\"\n\n[general]\nlastRunVersion = \"0.1.62\"\nopenProjectIn = \"same\"\n\n[editor]\nfontFamily = \"Monaco\"\nfontSize = 18\nlineHeight = 28\ncolorScheme = \"dark\"\n\n[agents]\ncustomModels = { claude = [\"deepseek-flash\"] }\ndefaults = { claude = { model = \"deepseek-flash\" } }\n\n[agents.swarm]\nmachines = { local = { enabled = true, excludedAgents = [], parallel = 4 } }\n\n[vcs.commit]\nagent = \"claude\"\nagentEffort = \"xhigh\"\nagentModel = \"default\"\n\n[vcs.confirmation]\nonCreate = \"silently\"\n",
+  "storage": {
+    "openidea.markdown.defaultMode": "editor",
+    "openidea.vcs.diffOptions": "{\"mode\":\"split\",\"ignore\":\"none\",\"highlight\":\"words\",\"collapse\":false,\"syncScroll\":true,\"alignChanges\":false,\"softWrap\":null}"
+  }
+}
